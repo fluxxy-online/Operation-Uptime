@@ -8,15 +8,6 @@ About 90 percent of the hardware used in this project was at one point heading f
 
 This one's for my tinkerers and anyone who wants to get more hands-on with the networking side of IT. Let's be real, with everything going on in the world, I think everyone should take a little more control of how they interact with the internet, and better yet, how the internet interacts with them. An ISP modem/router combo just isn't gonna cut it anymore.
 
-## What you need
-
-You're not gonna need much up front. We'll add a few more things as we go, but all you need to build your own router is:
-
-- A device with **2 or more Ethernet ports** (a USB Ethernet adapter works if yours only has one)
-- A **USB drive** you can flash OPNsense onto
-- A little bit of time
-
-
 
 ## What you'll end up with
 
@@ -24,7 +15,7 @@ You're not gonna need much up front. We'll add a few more things as we go, but a
 - A segmented network with VLANs
 - A VPN tunnel for remote access from anywhere
 - A handful of services self-hosted on your freshly built home network.
-- Optional: I am gonna throw this badboy in a 10 inch mini homelab rack by the time we're thru with it.
+- Optional: I am gonna throw this bad boy in a 10 inch mini homelab rack by the time we're thru with it.
 
 ## Chapters
 
