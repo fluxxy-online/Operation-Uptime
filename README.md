@@ -16,12 +16,15 @@ You're not gonna need much up front. We'll add a few more things as we go, but a
 - A **USB drive** you can flash OPNsense onto
 - A little bit of time
 
+
+
 ## What you'll end up with
 
 - A router/firewall you configured and control yourself
 - A segmented network with VLANs
 - A VPN tunnel for remote access from anywhere
 - A handful of services self-hosted on your freshly built home network.
+- Optional: I am gonna throw this badboy in a 10 inch mini homelab rack by the time we're thru with it.
 
 ## Chapters
 
